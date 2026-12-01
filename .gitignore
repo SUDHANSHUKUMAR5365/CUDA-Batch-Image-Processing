@@ -1,0 +1,7 @@
+batch_image
+batch_image.exe
+*.obj
+*.o
+input/
+output/
+__pycache__/

@@ -1,0 +1,1 @@
+{"version":"2.0.0","tasks":[{"label":"Run CUDA batch project","type":"shell","command":"bash run.sh","windows":{"command":"cmd /c run.bat"},"options":{"cwd":"${workspaceFolder}"},"problemMatcher":[]}]}
